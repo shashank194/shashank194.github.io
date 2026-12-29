@@ -442,13 +442,13 @@ h1 span {margin-left:.04em}
         </div>
       </article>
       <article class="smallcard">
-        <h3>16-bit arithmetic logic unit</h3>
+        <h3 id="verilog-alu">16-bit arithmetic logic unit</h3>
         <p>I designed a Verilog ALU and checked its arithmetic, bitwise logic, shifts and condition flags in Vivado simulation before synthesis.</p>
         <a class="textlink" href="https://www.linkedin.com/posts/shashank-c-r-924b83254_fpga-vlsi-rtldesign-activity-7398780430684082176-AGEG">View the ALU design <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </article>
       <article class="smallcard">
-        <h3>CMOS differential amplifier</h3>
-        <p>I laid out an NMOS pair with a PMOS active load in Cadence Virtuoso, verified the layout against the schematic and simulated the extracted circuit.</p>
+        <h3 id="cmos-amplifier">CMOS differential amplifier</h3>
+        <p>I used a symmetric layout for an NMOS differential pair with a PMOS active load in Cadence Virtuoso. The layout passed DRC, LVS and ERC. I then simulated the extracted circuit in Spectre.</p>
         <a class="textlink" href="https://www.linkedin.com/posts/shashank-c-r-924b83254_differentialpairamplifierreportshashank-activity-7462422801472294912-LyuJ">View layout and verification <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </article>
     </div>
@@ -469,7 +469,10 @@ h1 span {margin-left:.04em}
           </li>
           <li class="entry">
             <div class="rowtitle"><h3>VLSI Analyst</h3><span class="date">Nov 2025 – May 2026</span></div>
-            <div class="org">Capgemini Engineering</div>
+            <div class="org">Capgemini Engineering · Bengaluru</div>
+            <p><strong>VLSI projects I published during this period</strong></p>
+            <p><strong>Digital design.</strong> I wrote and synthesized a <a href="#verilog-alu">16-bit ALU</a> in Verilog. I used Vivado testbench waveforms to check arithmetic, logic, shifts and status flags.</p>
+            <p><strong>Analog layout and verification.</strong> I designed a <a href="#cmos-amplifier">CMOS differential amplifier</a>, checked the layout against the schematic and ran post-layout simulations with extracted parasitics.</p>
           </li>
           <li class="entry">
             <div class="rowtitle"><h3>System Design Engineer</h3><span class="date">Dec 2024 – May 2025</span></div>
@@ -497,6 +500,8 @@ h1 span {margin-left:.04em}
       <div class="tool"><h3>Hardware interfaces</h3><p>ADC and DAC interfaces, LVDS, Ethernet, UDP, SPI, UART, I²C, RS-422 and STM32 integration.</p></div>
       <div class="tool"><h3>Implementation and IP</h3><p>Vivado, Quartus, FIR Compiler, DDS Compiler, Clocking Wizard, FIFO Generator and static timing analysis.</p></div>
       <div class="tool"><h3>Verification</h3><p>QuestaSim, Vivado Simulator, ILA captures and waveform analysis. Reference models in MATLAB, Python and C.</p></div>
+      <div class="tool"><h3>Custom IC design</h3><p>CMOS schematics, transistor matching and symmetric layout in Cadence Virtuoso. DC and voltage corner analysis of a 6T SRAM cell.</p></div>
+      <div class="tool"><h3>Physical verification</h3><p>Design rule checks (DRC), layout versus schematic (LVS), electrical rule checks (ERC), parasitic extraction and post-layout simulation in Spectre.</p></div>
     </div>
   </section>
 </main>
