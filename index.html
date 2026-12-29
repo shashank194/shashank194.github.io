@@ -121,8 +121,6 @@ h3 {font-size: clamp(23px,2vw,28px); line-height: 1.25; font-weight: 680; letter
 .tags {gap: 7px; flex-wrap:wrap; margin: 0 0 15px}
 .tag {font-size: 11px; padding: 4px 9px; background:#eaf1fb; border-radius: 6px; color: #254f89; letter-spacing:.035em}
 .tag.good {color:#086653; background:#dcf7ef}
-.tag.open {color:#864800; background:#fff0d6}
-.note {font-size:14px; color:#74410c; background:#fffaef; border-left:3px solid #edaf57; padding: 9px 12px; margin-top:20px}
 .smallcard {padding: 27px 31px; display:flex; flex-direction:column; background:transparent; border-color:#c9d6e2}
 .smallcard h3 {font-size:22px}
 .smallcard p {font-size:15px; margin-top:9px}
@@ -434,11 +432,10 @@ h1 span {margin-left:.04em}
           <figcaption class="finish">LVDS receiver → async FIFO → DMA → DDR</figcaption>
         </figure>
         <div class="copy">
-          <div class="tags"><span class="tag open">Timing in progress</span><span class="tag">Zynq-7000</span></div>
-          <h3>Four-channel ADC acquisition</h3>
-          <p>I built an LVDS receiver that packs four 16-bit samples into each 64-bit AXI4-Stream transfer. An asynchronous FIFO separates the ADC and DMA clocks.</p>
-          <p><strong>12 of 12 simulation checks passed</strong> at 125 MSPS, including backpressure, overflow detection and reset recovery.</p>
-          <div class="note">The design routed in Vivado. Nine LVDS inputs still fail hold timing, so hardware testing is pending.</div>
+          <div class="tags"><span class="tag good">RTL simulation</span><span class="tag">Zynq-7000</span></div>
+          <h3>Four-channel AD9653 ADC interface</h3>
+          <p>I designed an LVDS receiver that combines one 16-bit sample from each of four channels into a single 64-bit AXI4-Stream transfer. An asynchronous FIFO bridges the ADC and DMA clock domains.</p>
+          <p><strong>All 12 checks passed in RTL simulation</strong> at 125 MSPS. The tests covered backpressure, overflow detection and recovery after reset.</p>
         </div>
       </article>
       <article class="smallcard">
@@ -461,8 +458,8 @@ h1 span {margin-left:.04em}
           <li class="entry">
             <div class="rowtitle"><h3>FPGA Design Engineer</h3><span class="date">Sep 2026 – Present</span></div>
             <div class="org"><a href="https://www.nspacetech.in/">N Space Tech <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
-            <p>I work on FPGA design for aerospace and defence electronics, including video telemetry and signal processing. My technical focus includes telemetry alignment, gated integration and digital frequency synthesis.</p>
-            <p>N Space Tech develops ground stations, telemetry antennas and Zynq-based digital systems.</p>
+            <p>I design and verify FPGA logic for aerospace and defence electronics. My work spans video telemetry, telemetry boresighting, gated integration and digital frequency synthesis.</p>
+            <p>I implement real-time signal processing algorithms in Verilog and SystemVerilog, test the RTL in simulation and use Vivado’s Integrated Logic Analyzer to debug signals on the FPGA.</p>
           </li>
           <li class="entry">
             <div class="rowtitle"><h3>VLSI Analyst</h3><span class="date">Nov 2025 – May 2026</span></div>
